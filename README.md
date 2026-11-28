@@ -26,4 +26,10 @@ If you add it while the old one is still enabled, each plugin shows up twice in 
 
 To switch, uninstall the plugin, install it again from this address, then remove the old address. Keeping your settings through that switch is untested, so note them down first.
 
+## Something not working right?
+
+If a plugin isn't working, open an issue on its own repo: [Luna Wondrous Tails](https://github.com/LunaBelleElite/LunaWonderousTails/issues) or [Luna Shopping List](https://github.com/LunaBelleElite/LunaShoppingList/issues). If this address doesn't work or a plugin doesn't show up in the installer, [open an issue here](https://github.com/LunaBelleElite/LunaPlugins/issues) and tell me what happened.
+
+Would rather talk it through? Come find me on the [LunaPrograms Discord](https://discord.gg/64Gg9qdgsT). The FF14 Plugins section has a support channel for how-do-I questions and a bug-reports channel for things that are actually broken.
+
 Licence: AGPL-3.0-or-later.
