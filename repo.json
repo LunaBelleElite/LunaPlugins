@@ -3,7 +3,7 @@
     "Author": "LunaBelleElite",
     "Name": "Luna Wondrous Tails",
     "InternalName": "LunaWonderousTails",
-    "AssemblyVersion": "1.0.0.6",
+    "AssemblyVersion": "1.0.0.7",
     "Description": "Shows the odds of 1, 2 and 3 lines beside the Wondrous Tails reward tiers, says whether a Shuffle improves your chance of at least one line, and lists the unlocked duties that fill each open slot.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/LunaBelleElite/LunaWonderousTails",
@@ -20,16 +20,16 @@
     "LoadPriority": 0,
     "Punchline": "Keep-or-shuffle odds and open-slot duties for Wondrous Tails.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/LunaBelleElite/LunaWonderousTails/releases/download/ver-1.0.0.6/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/LunaBelleElite/LunaWonderousTails/releases/download/ver-1.0.0.6/latest.zip",
-    "DownloadLinkTesting": "https://github.com/LunaBelleElite/LunaWonderousTails/releases/download/ver-1.0.0.6/latest.zip",
-    "LastUpdate": 1795909357
+    "DownloadLinkInstall": "https://github.com/LunaBelleElite/LunaWonderousTails/releases/download/ver-1.0.0.7/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/LunaBelleElite/LunaWonderousTails/releases/download/ver-1.0.0.7/latest.zip",
+    "DownloadLinkTesting": "https://github.com/LunaBelleElite/LunaWonderousTails/releases/download/ver-1.0.0.7/latest.zip",
+    "LastUpdate": 1796663497
   },
   {
     "Author": "LunaBelleElite",
     "Name": "Luna Shopping List",
     "InternalName": "LunaShoppingList",
-    "AssemblyVersion": "1.1.1.0",
+    "AssemblyVersion": "1.2.0.1",
     "Description": "Open an Artisan or Allagan Tools crafting list, or one you made in the plugin, and it asks Universalis for current prices. It shows where to buy each item and suggests the plan with the fewest worlds for what you're willing to spend.",
     "Punchline": "Turns a crafting list into a shopping list that says which world to buy each thing on.",
     "Tags": [
@@ -47,10 +47,35 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1796184240,
-    "Changelog": "- **All data centers** now follows the new Data Center Travel routes. From North America it lists your own region, Europe and Materia (Oceania). From Europe it lists your own region, North America and Materia.\n- From Japan it lists your own region and Materia. From Materia it lists Materia only.\n- The North America and Europe route is temporary, and Square Enix hasn't said when it ends. The list will change if the routes do.\n- **My region (cross-world)** is unchanged.\n- On a big list in All data centers, a few more items may be marked \"(estimate)\", because more worlds are searched.",
-    "DownloadLinkInstall": "https://github.com/LunaBelleElite/LunaShoppingList/releases/download/ver-1.1.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/LunaBelleElite/LunaShoppingList/releases/download/ver-1.1.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/LunaBelleElite/LunaShoppingList/releases/download/ver-1.1.1.0/latest.zip"
+    "LastUpdate": 1796663692,
+    "Changelog": "- The install steps now use one repository for all of my plugins.",
+    "DownloadLinkInstall": "https://github.com/LunaBelleElite/LunaShoppingList/releases/download/ver-1.2.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/LunaBelleElite/LunaShoppingList/releases/download/ver-1.2.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/LunaBelleElite/LunaShoppingList/releases/download/ver-1.2.0.1/latest.zip"
+  },
+  {
+    "Author": "LunaBelleElite",
+    "Name": "Luna Profit Board",
+    "InternalName": "LunaProfitBoard",
+    "AssemblyVersion": "0.12.0.0",
+    "Description": "Shows which crafts are easy to make and worth selling, with current prices from Universalis. Open it with /lpb, filter the list, sort the table, and export what you pick to Teamcraft or Luna Shopping List.",
+    "Punchline": "Shows which crafts are easy and make profit.",
+    "Tags": [
+      "crafting",
+      "market",
+      "profit"
+    ],
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/LunaBelleElite/LunaProfitBoard",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1796668373,
+    "DownloadLinkInstall": "https://github.com/LunaBelleElite/LunaProfitBoard/releases/download/ver-0.12.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/LunaBelleElite/LunaProfitBoard/releases/download/ver-0.12.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/LunaBelleElite/LunaProfitBoard/releases/download/ver-0.12.0.0/latest.zip"
   }
 ]
