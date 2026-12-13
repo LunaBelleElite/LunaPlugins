@@ -18,6 +18,7 @@ After an update, a new version can take a few minutes to appear.
 - [Luna Wondrous Tails](https://github.com/LunaBelleElite/LunaWonderousTails): keep-or-shuffle odds and open-slot duties for Wondrous Tails.
 - [Luna Shopping List](https://github.com/LunaBelleElite/LunaShoppingList): turns a crafting list into a shopping list that says which world to buy each thing on.
 - [Luna Profit Board](https://github.com/LunaBelleElite/LunaProfitBoard): shows which crafts are easy to make and worth selling, with current prices from Universalis.
+- [Luna Gil Tracker](https://github.com/LunaBelleElite/LunaGilTracker): shows whether an item you want is cheap right now and keeps a record of where your gil went.
 
 ## Already using a plugin's own address?
 
@@ -29,7 +30,7 @@ To switch, uninstall the plugin, install it again from this address, then remove
 
 ## Something not working right?
 
-If a plugin isn't working, open an issue on its own repo: [Luna Wondrous Tails](https://github.com/LunaBelleElite/LunaWonderousTails/issues), [Luna Shopping List](https://github.com/LunaBelleElite/LunaShoppingList/issues) or [Luna Profit Board](https://github.com/LunaBelleElite/LunaProfitBoard/issues). If this address doesn't work or a plugin doesn't show up in the installer, [open an issue here](https://github.com/LunaBelleElite/LunaPlugins/issues) and tell me what happened.
+If a plugin isn't working, open an issue on its own repo: [Luna Wondrous Tails](https://github.com/LunaBelleElite/LunaWonderousTails/issues), [Luna Shopping List](https://github.com/LunaBelleElite/LunaShoppingList/issues), [Luna Profit Board](https://github.com/LunaBelleElite/LunaProfitBoard/issues) or [Luna Gil Tracker](https://github.com/LunaBelleElite/LunaGilTracker/issues). If this address doesn't work or a plugin doesn't show up in the installer, [open an issue here](https://github.com/LunaBelleElite/LunaPlugins/issues) and tell me what happened.
 
 Would rather talk it through? Come find me on the [LunaPrograms Discord](https://discord.gg/64Gg9qdgsT). The FF14 Plugins section has a support channel for how-do-I questions and a bug-reports channel for things that are actually broken.
 
